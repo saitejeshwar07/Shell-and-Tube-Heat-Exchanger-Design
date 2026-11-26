@@ -126,7 +126,7 @@ Run the validation script separately to execute the independent calculation chec
 
 ## Author
 
-Abdul Kaif
-
+Pawar Sai Tejeshwar
+3rd year
 Chemical Engineering Undergraduate
-Jadavpur University
+Indian Institute of Technology Gandhinagar
